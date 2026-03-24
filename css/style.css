@@ -403,6 +403,49 @@ p.small{
 .header-description {
     margin-bottom: 50px !important;
 }
+.fixed-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    background-color: rgba(243, 239, 232, 0.6);
+    backdrop-filter: blur(54px);
+
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-100%);
+    transition: all 0.3s ease;
+}
+
+.fixed-header.show {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.fixed-header .underline {
+    color: #000;
+}
+
+.fixed-header .underline:hover {
+    color: #000;
+    border-bottom: 1px solid #000;
+}
+
+.fixed-header .navbar-text {
+    color: #000 !important;
+}
+
+.fixed-header .navbar-text a {
+    color: #000;
+}
+
+/* Логотип в фиксированной шапке */
+.fixed-header .navbar-brand img {
+    width: 181px;
+    height: 30px;
+}
 
 
 /* navigation */
@@ -469,7 +512,7 @@ a[href^="tel:"]:hover{
     margin-right: 0px;
     padding: 30px 0 !important;
 }
-.underline{color: #fff;}
+.underline{color: #fff; text-decoration: none;}
 .underline:hover{
     text-decoration: none;
     color: #fff;

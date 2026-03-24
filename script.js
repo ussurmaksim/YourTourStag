@@ -25,5 +25,16 @@ $(document).ready(function () {
             $(this).css('color', '#A6A6A6');
         }
     });
+
+    var $fixedHeader = $('#fixedHeader');
+    var scrollThreshold = 450;
+
+    $(window).on('scroll', function() {
+        if ($(this).scrollTop() > scrollThreshold) {
+            $fixedHeader.addClass('show');
+        } else {
+            $fixedHeader.removeClass('show');
+        }
+    });
 })
 
