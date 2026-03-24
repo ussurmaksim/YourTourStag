@@ -16,4 +16,13 @@ $(document).ready(function () {
 
     $('#dateFrome').attr('min', todayFormatted);
 
+
+    $('#select').on('change', function() {
+        if (this.selectedIndex > 0) {
+            $(this).css('color', '#000');
+        } else {
+            $(this).css('color', '#A6A6A6');
+        }
+    });
 })
+

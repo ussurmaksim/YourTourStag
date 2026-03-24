@@ -213,6 +213,11 @@ body{
     padding: 20px;
     margin-top: 8px;
 }
+.form-control:focus {
+    outline: none;
+    box-shadow: none;
+    border: none;
+}
 
 .form-check {
     position: relative;
@@ -756,29 +761,34 @@ input#name::placeholder {
     overflow: hidden;
     background: url('../img/ic-dropdown.svg') no-repeat;
     background-position: 95.5% ;
-    background-size: 14px;
+    background-size: 26px;
     background-color: #F9F7F4;
+    color: #A6A6A6;
+}
+
+#select.form-control:focus {
+    color: #000;
 }
 
 .n{color:#A6A6A6}
 
 .y{
     color:black;
-    height: 68px;
     width: 100%;
     max-width: 500px;
-    border-radius: 10px;
-    border: 1px solid #F4F0E9;
-    font-size: 20px;
     margin-left: 15px;
     padding-left: 12px;
     outline: none;
-    margin-bottom: 30px;
+    height: 68px;
+    border-radius: 10px;
+    border: 1px solid #F4F0E9;
+    font-size: 20px;
+    /*margin-bottom: 33px;*/
     appearance: none;
     overflow: hidden;
-    background: url('../img/Rectangle 36 (Stroke).svg') no-repeat;
+    background: url('../img/ic-dropdown.svg') no-repeat;
     background-position: 95.5% ;
-    background-size: 14px;
+    background-size: 26px;
     background-color: #F9F7F4;
 }
 .y:focus,#select.form-control:focus{
@@ -830,6 +840,9 @@ input.data{
     .form-field{
         padding: 60px;
     }
+    #comm {
+        max-width: 810px;
+    }
 }
 
 @media screen and (max-width:767px) {
@@ -857,6 +870,12 @@ input.data{
 }
 
 @media screen and (max-width: 448px) {
+    #comm {
+        max-width: 278px;
+    }
+    .form-control {
+        padding: 10px;
+    }
 
 }
 @media screen and (max-width:411px) {
@@ -1458,6 +1477,11 @@ img.story-photo{
     margin-right: 30px;
     width: 370px;
     height: 370px;
+}
+.footer-text {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
 }
 .footer-text a{
     color: #1B1F2B;
