@@ -15,6 +15,7 @@ $(document).ready(function () {
     var todayFormatted = yyyy + '-' + mm + '-' + dd;
 
     $('#dateFrome').attr('min', todayFormatted);
+    $('#dateTo').attr('min', todayFormatted);
 
 
     $('#select').on('change', function() {
